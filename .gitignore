@@ -1,0 +1,12 @@
+.history/
+.hq/
+*.kicad_prl
+*.kicad_*-bak
+~*.lck
+_autosave-*
+_auto_saved_files_
+*-backups/
+fp-info-cache
+/*-drc.rpt
+.DS_Store
+Thumbs.db

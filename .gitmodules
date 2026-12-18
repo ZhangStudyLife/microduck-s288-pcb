@@ -1,0 +1,4 @@
+[submodule "imu"]
+	path = imu
+	url = https://github.com/ZhangStudyLife/AT32F405_IMU.git
+	branch = hardware/v2-23mm
